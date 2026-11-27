@@ -1,2 +1,2 @@
 # gocorrectify-releases
-launch-2
+Read
